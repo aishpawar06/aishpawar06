@@ -79,7 +79,7 @@ A collection of data-structure and algorithm solutions, organized to make my pro
 [Explore my DSA repository →](https://github.com/aishpawar06/DSA_java)
 
 ### ◈ Hackathon projects
-I've explored collaborative projects such as SkillBuddies and CivicWatch, working on ideas around personalized learning and civic infrastructure accountability.
+I've explored collaborative projects such as GeoSyncAI and CivicWatch, working on ideas around AI-powered geospatial data integration and civic infrastructure accountability.
 
 *I'm interested in building software that solves real problems.*
 
