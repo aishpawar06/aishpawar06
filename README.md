@@ -1,127 +1,137 @@
-<!--
-  Aishwarya Pawar | GitHub Profile README
-  Theme: Midnight / Electric Blue
--->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:312E81,100:0EA5E9&height=200&section=header&text=Aishwarya%20Pawar&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Building%20skills%2C%20one%20commit%20at%20a%20time.&descSize=16&descAlignY=60" width="100%" alt="Aishwarya Pawar banner"/>
 
-  <h3>IT Student · Java Programmer · Open-Source Contributor</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:172554,100:0284C7&height=230&section=header&text=AISHWARYA%20PAWAR&fontSize=48&fontColor=EAF4FF&fontAlignY=38&desc=BUILDING.%20BREAKING.%20UNDERSTANDING.&descSize=15&descColor=7DD3FC&descAlignY=59" width="100%" alt="Aishwarya Pawar developer banner"/>
 
-  <p>
-    <a href="https://github.com/aishpawar06">
-      <img src="https://img.shields.io/badge/GitHub-aishpawar06-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-    </a>
-    <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=for-the-badge" alt="Software development"/>
-    <img src="https://img.shields.io/badge/Always-Learning-7C3AED?style=for-the-badge" alt="Always learning"/>
-  </p>
+<br/>
 
-  <br/>
+[![GitHub](https://img.shields.io/badge/GitHub-aishpawar06-0B1220?style=flat-square&logo=github&logoColor=white)](https://github.com/aishpawar06)
+[![Focus](https://img.shields.io/badge/FOCUS-Software%20Engineering-172554?style=flat-square)](#)
+[![Open Source](https://img.shields.io/badge/OPEN%20SOURCE-Active-075985?style=flat-square&logo=github)](#)
 
-  *Curious about how things work. Excited to make them work better.*
+### Engineer in progress. Curious by default.
+
+*I like understanding how things work, figuring out why they fail, and building better versions.*
+
 </div>
 
 ---
 
-## `$ whoami`
+## `01 / whoami`
 
-I'm an Information Technology student who enjoys solving problems, exploring technologies, and turning ideas into working software.
+I'm an Information Technology student interested in **Java, problem-solving, and software engineering**.
 
-I'm currently building my skills in **Java, Data Structures & Algorithms, software development, and open source**. I enjoy understanding why something breaks, investigating the underlying cause, and writing tests that make sure the same bug doesn't return.
+I learn best by building: working through a problem, reading unfamiliar code, testing assumptions, and improving the implementation. Lately, that has meant building Java applications, practising DSA, and contributing fixes to open-source projects.
 
 ```text
-Currently learning    →  Java, DSA & software development
-Practicing            →  Problem-solving and algorithmic thinking
-Exploring             →  Different technologies and development tools
-Contributing          →  Open-source projects
+$ currently
+  building       → Java applications with Spring Boot
+  practising     → Data Structures & Algorithms in Java
+  working with   → PostgreSQL, SQL, Git and REST APIs
+  contributing   → Bug fixes, tests and open-source improvements
 ```
 
-## ⚡ Current focus
+## `02 / selected work`
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>01 · Problem solving</h3>
-      DSA in Java, algorithmic thinking, and writing clearer solutions.
-    </td>
-    <td width="50%">
-      <h3>02 · Software development</h3>
-      Exploring languages, frameworks, APIs, databases, and the tools used to build applications.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>03 · Open source</h3>
-      Debugging real issues, writing regression tests, and learning from maintainer feedback.
-    </td>
-    <td width="50%">
-      <h3>04 · Continuous learning</h3>
-      Exploring different areas of technology by building things rather than just collecting tutorials.
-    </td>
-  </tr>
-</table>
+### ApprovalFlow
+**A role-based approval and compliance workflow application**
 
-## 🛠️ My toolbox
+A Java application exploring multi-stage approvals, reviewer assignment, authentication, and audit history.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,cpp,c,html,css,js,git,github,vscode&perline=6" alt="Technologies and tools"/>
-</p>
+`Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL`
 
-<p align="center">
-  <sub>My stack keeps growing as I build and contribute.</sub>
-</p>
+- Role-based access for employees, managers, finance reviewers, and admins.
+- Manager and finance reviewer assignment workflows.
+- Approval decisions, resubmission flow, and audit history.
+- Built with a focus on clear business rules and testable backend logic.
 
-## 🚀 Things I'm building
-
-### ◈ DSA in Java
-A collection of data-structure and algorithm solutions, organized to make my problem-solving progress easier to review.
-
-[Explore my DSA repository →](https://github.com/aishpawar06/DSA_java)
-
-### ◈ Hackathon projects
-I've explored collaborative projects such as GeoSyncAI and CivicWatch, working on ideas around AI-powered geospatial data integration and civic infrastructure accountability.
-
-*I'm interested in building software that solves real problems.*
-
-## 🌱 Open source, in practice
-
-I contribute to projects including **Obyflow** and **Hoovik**, learning how production codebases work beyond personal projects.
-
-A few contributions I'm proud of:
-
-- Fixed Chroma distance-to-similarity handling in both TypeScript and Python adapters.
-- Added regression tests and aligned Python event validation with TypeScript rules.
-- Improved safe command-line workflows with a `--dry-run` option.
-- Worked on bug fixes involving caching, timers, and stable identifiers.
-
-**My favourite part:** taking a bug report, understanding the underlying problem, and turning it into a tested fix.
-
-<p align="center">
-  <a href="https://github.com/Obyflow/obyflow/pulls?q=is%3Apr+author%3Aaishpawar06+is%3Amerged">
-    <img src="https://img.shields.io/badge/Explore%20my-merged%20Obyflow%20PRs-2563EB?style=for-the-badge&logo=github" alt="Merged Obyflow contributions"/>
-  </a>
-</p>
-
-
-## 📊 My GitHub corner
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aishpawar06&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishpawar06&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=aishpawar06&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</div>
-
-## 🧭 A little about how I work
-
-I don't expect to know everything before starting. I prefer to understand the problem, make a small change, test it, learn from feedback, and improve.
-
-**One bug understood. One test written. One commit at a time.**
+[View repository →](https://github.com/aishpawar06/ApprovalFlow)
 
 ---
 
+### DSA in Java
+**A growing collection of problem-solving practice**
+
+My solutions and notes for data structures and algorithms, with an emphasis on understanding the approach and its complexity.
+
+`Java` `Data Structures` `Algorithms`
+
+[Explore repository →](https://github.com/aishpawar06/DSA_java)
+
+---
+
+### CivicWatch
+**Civic complaint tracking and accountability**
+
+A hackathon project focused on making civic complaints easier to report and track, with location-aware reporting and status visibility.
+
+`HTML` `CSS` `JavaScript` `Firebase`
+
+---
+
+## `03 / open source`
+
+I enjoy working in existing codebases because they teach you things a clean personal project can't: unfamiliar architecture, edge cases, regression risks, and the value of good tests.
+
+Some areas I've contributed to:
+
+- Fixed Chroma distance-to-similarity handling across TypeScript and Python adapters.
+- Added regression tests and aligned Python event validation with TypeScript rules.
+- Improved command-line workflows with a `--dry-run` option.
+- Worked on bug fixes involving caching, timers, and stable identifiers.
+
+**What I enjoy most:** tracing a reported issue to its root cause and turning the fix into something that can be tested.
+
+[View my merged Obyflow pull requests →](https://github.com/Obyflow/obyflow/pulls?q=is%3Apr+author%3Aaishpawar06+is%3Amerged)
+
+---
+
+## `04 / toolkit`
+
 <div align="center">
-  <h3>Thanks for stopping by! 👋</h3>
-  <p>Always learning. Always building. Always curious.</p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:312E81,100:101828&height=100&section=footer" width="100%" alt="Decorative footer"/>
+
+### Languages
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js" alt="Java, Python, C++, C and JavaScript"/>
+
+### Frameworks, databases & tools
+<img src="https://skillicons.dev/icons?i=spring,postgres,mysql,firebase,html,css,git,github,vscode" alt="Spring, PostgreSQL, MySQL, Firebase, HTML, CSS, Git, GitHub and VS Code"/>
+
+</div>
+
+---
+
+## `05 / github activity`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aishpawar06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=7DD3FC&icon_color=38BDF8&text_color=C7D2E5&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishpawar06&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=7DD3FC&text_color=C7D2E5" alt="Most used languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=aishpawar06&theme=tokyonight&hide_border=true&background=0B1020&ring=38BDF8&fire=7DD3FC&currStreakLabel=7DD3FC" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## `06 / principles`
+
+```text
+Understand the problem before reaching for a fix.
+Prefer small, reviewable changes.
+Test the behaviour, not just the happy path.
+Treat feedback as part of the engineering process.
+Keep learning beyond the tools I already know.
+```
+
+<div align="center">
+
+### LESS TALK. MORE COMMITS.
+
+*Thanks for stopping by.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,55:172554,100:080D1A&height=110&section=footer" width="100%" alt="Decorative blue footer"/>
+
 </div>
