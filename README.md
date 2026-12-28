@@ -1,61 +1,41 @@
 
 <div align="center">
 
-# ◢ AISHWARYA PAWAR
+<img src="assets/header.svg" width="100%" alt="Geometric glass header"/>
 
-### SOFTWARE DEVELOPMENT · JAVA · OPEN SOURCE
-
-`BUILDING` / `DEBUGGING` / `LEARNING`
-
-<br/>
-
-<img src="https://img.shields.io/badge/ENGINEERING-IN%20PROGRESS-164E63?style=for-the-badge&labelColor=071521" />
-<img src="https://img.shields.io/badge/BASED%20ON-CURIOSITY-0E7490?style=for-the-badge&labelColor=071521" />
-
-<br/><br/>
-
-[GitHub](https://github.com/aishpawar06) &nbsp; ◈ &nbsp;
-[Repositories](https://github.com/aishpawar06?tab=repositories) &nbsp; ◈ &nbsp;
-[Pull Requests](https://github.com/aishpawar06?tab=pullrequests)
+[![GitHub](https://img.shields.io/badge/GitHub-aishpawar06-102B3A?style=for-the-badge&logo=github&logoColor=7DD3FC)](https://github.com/aishpawar06)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-164E63?style=for-the-badge&logo=linkedin&logoColor=7DD3FC)](https://www.linkedin.com/in/aishwaryapawar06)
 
 </div>
 
 ---
 
+## `01` / About
+
 <table>
 <tr>
 <td width="55%" valign="top">
 
-### ◈ 01 / ABOUT ME
+### A little about me
 
-I'm an Information Technology student interested in building software, solving problems, and understanding how things work beneath the surface.
-
-Currently focused on:
-
-- Java & Spring Boot
-- Data Structures & Algorithms
-- Software Engineering
-- Open Source Development
+-  Third-year Information Technology student
+-  Building with Java and Spring Boot
+-  Practising DSA and problem solving
+-  Exploring open-source development and software engineering
+-  Interested in backend systems and software engineering
 
 </td>
 <td width="45%" valign="top">
 
-### ◈ CURRENT STATUS
+### Quick snapshot
 
-```yaml
-learning:
-  - Java
-  - DSA
-
-building:
-  - ApprovalFlow
-
-practising:
-  - Problem Solving
-
-exploring:
-  - Open Source
-```
+| | |
+|---|---|
+| **Degree** | BE Information Technology |
+| **University** | SPPU |
+| **Batch** | 2028 |
+| **CGPA** | 9.36 |
+| **Focus** | Java · DSA · Backend |
 
 </td>
 </tr>
@@ -63,91 +43,102 @@ exploring:
 
 ---
 
-## ◢ 02 / FEATURED PROJECTS
+## `02` / Featured Projects
 
-### 01. ApprovalFlow
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<sub>JAVA APPLICATION · INDIVIDUAL PROJECT</sub>
+### ApprovalFlow
 
-**Role-based approval and compliance workflow system**
+**Multi-stage approval management system**
 
-A multi-stage approval application designed around structured reviewer assignments, secure access, and traceable decisions.
+A role-based workflow system for managing institutional approvals, reviewer assignments, resubmissions and audit trails.
 
-`JAVA 21` `SPRING BOOT` `SPRING SECURITY` `JWT` `POSTGRESQL`
+`Java` `Spring Boot` `PostgreSQL` `Spring Security`
 
-| Feature | Implementation |
-|:--|:--|
-| Authentication | Stateless JWT authentication |
-| Authorization | Role-based access control |
-| Workflow | Multi-stage approval process |
-| Assignments | Manager and Finance reviewer assignment |
-| Audit | Role-filtered audit history |
-| Resubmission | Changes requested and resubmission flow |
+[Repository ↗](https://github.com/aishpawar06/ApprovalFlow)
 
-[◈ VIEW PROJECT](https://github.com/aishpawar06/ApprovalFlow)
+</td>
+<td width="50%" valign="top">
 
----
+### CivicWatch
 
-### 02. DSA in Java
+**Civic complaint tracking platform**
 
-<sub>PROBLEM SOLVING · CONTINUOUS PRACTICE</sub>
+A platform for tracking civic complaints with ward-level visibility, location-based reporting and complaint status updates.
 
-A growing collection of DSA solutions, organised to track problem-solving progress and strengthen algorithmic thinking.
+`JavaScript` `Firebase` `HTML` `CSS`
 
-`JAVA` `ALGORITHMS` `DATA STRUCTURES`
+**Achievement:** Top 10 — GDGOC Cyberathon 2026
 
-[◈ EXPLORE REPOSITORY](https://github.com/aishpawar06/DSA_java)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### DSA Java
 
-### 03. GeoSync AI
+**Problem solving with Java**
 
-<sub>HACKATHON / COLLABORATIVE PROJECT</sub>
+A collection of Data Structures and Algorithms problems solved while strengthening problem-solving fundamentals.
 
-Exploring AI-assisted geospatial data integration and cadastral data reconciliation.
+`Java` `DSA` `LeetCode`
 
-`GEOSPATIAL DATA` `POSTGIS` `AI`
+[Repository ↗](https://github.com/aishpawar06/DSA_java)
 
-[◈ EXPLORE PROJECT](https://github.com/aishpawar06/geosync-ai)
+</td>
+<td width="50%" valign="top">
 
----
 
-### 04. CivicWatch
 
-<sub>GDGOC CYBERATHON 2026 · TOP 10</sub>
-
-A civic complaint tracking platform focused on location-aware reporting, complaint status visibility, and accountability.
-
-`HTML` `CSS` `JAVASCRIPT` `FIREBASE`
+</td>
+</tr>
+</table>
 
 ---
 
-## ◢ 03 / OPEN SOURCE
+## `03` / Open Source
 
-**I enjoy going beyond writing code from scratch.**
+Contributing to open-source projects through bug fixes, improvements and tests.
 
-Understanding existing codebases, debugging unfamiliar behaviour, and contributing tested fixes are a big part of my learning journey.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Contribution highlights
+### Sieve-AML
 
-| Area | Work |
-|:--|:--|
-| Chroma adapters | Fixed distance-to-similarity handling in TypeScript and Python |
-| Validation | Added regression tests and aligned Python event validation with TypeScript |
-| CLI | Improved safe command-line workflows with `--dry-run` |
-| Bug fixes | Worked on caching, timers, and stable identifiers |
+Working on Java-based open-source contributions, including CLI improvements and provider-fetching functionality.
 
-**My approach:** Understand the root cause → implement the fix → verify with tests.
+[Repository ↗](https://github.com/sieve-aml/sieve-aml)
 
-<div align="center">
+</td>
+<td width="50%" valign="top">
 
-[![Merged PRs](https://img.shields.io/badge/OBYFLOW-EXPLORE%20MERGED%20PRS-164E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Obyflow/obyflow/pulls?q=is%3Apr+author%3Aaishpawar06+is%3Amerged)
+### Obyflow
 
-</div>
+Contributions across TypeScript and Python implementations, including validation improvements and regression tests.
+
+[Repository ↗](https://github.com/aishpawar06?tab=contributions)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Hoovik
+
+Contributed bug fixes and improvements involving caching, CLI functionality and stable identifiers.
+
+[Repository ↗](https://github.com/AnupamKumar-1/Hoovik)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ◢ 04 / TOOLKIT
+## `04` / Toolkit
 
 <div align="center">
 
@@ -163,58 +154,22 @@ Understanding existing codebases, debugging unfamiliar behaviour, and contributi
 
 ---
 
-## ◢ 05 / GITHUB ACTIVITY
+
+## `05` / GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aishpawar06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=071521&title_color=7DD3FC&icon_color=38BDF8&text_color=DCEEF7&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=aishpawar06&show_icons=true&hide_rank=true&hide=issues&hide_border=true&bg_color=071521&title_color=38BDF8&icon_color=7DD3FC&text_color=DCEEF7"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishpawar06&layout=compact&theme=tokyonight&hide_border=true&bg_color=071521&title_color=7DD3FC&text_color=DCEEF7" alt="Most used languages"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aishpawar06&layout=compact&hide_border=true&bg_color=071521&title_color=38BDF8&text_color=DCEEF7&langs_count=5"/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=aishpawar06&theme=tokyonight&hide_border=true&background=071521&ring=38BDF8&fire=7DD3FC&currStreakLabel=7DD3FC" alt="GitHub contribution streak"/>
+<img width="95%" src="https://streak-stats.demolab.com/?user=aishpawar06&hide_border=true&background=071521&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=DCEEF7&sideLabels=7DD3FC&sideNums=DCEEF7&dates=7DD3FC&stroke=164E63"/>
 
 </div>
 
----
-
-## ◢ 06 / ENGINEERING MINDSET
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-**01**
-
-Understand first.
-
-</td>
-<td align="center" width="33%">
-
-**02**
-
-Build with purpose.
-
-</td>
-<td align="center" width="33%">
-
-**03**
-
-Test everything.
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 
-<br/>
-
-`LESS TALK` &nbsp; ◈ &nbsp; `MORE COMMITS`
-
-<br/><br/>
-
-<sub> AISHWARYA PAWAR · 2026 </sub>
+**LEARN. BUILD. CONTRIBUTE.**
 
 </div>
